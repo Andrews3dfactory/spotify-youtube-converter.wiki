@@ -76,7 +76,7 @@ Open a terminal or command prompt in your project folder and run:
 `pip install spotipy google-auth google-auth-oauthlib youtube-dl yt-dlp`
 
 
-These packages are required for Spotify API access, YouTube API authentication, and video downloading.
+> These packages are required for Spotify API access, YouTube API authentication, and video downloading.
 
 ---
 
